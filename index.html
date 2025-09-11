@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="/The-social/assets/favicon-DMBxc4y1.ico">
+    <title>The-social</title>
+
+    <script type="text/javascript">
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+
+<script>
+  var pathname = window.location.pathname;
+  if (!pathname.endsWith("/")) {
+    pathname += "/";
+    console.log(pathname);
+    
+    window.location.replace(pathname);
+  }
+</script>
+
+    <script type="module" crossorigin src="/The-social/assets/index-DvGJ7YU3.js"></script>
+    <link rel="stylesheet" crossorigin href="/The-social/assets/index-B2vTiEB6.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
